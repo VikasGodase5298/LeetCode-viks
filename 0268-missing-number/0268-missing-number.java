@@ -19,7 +19,7 @@ class Solution {
 
         //Better approach   TC = O(n+n)  SC=O(n)
         //Hashing
-        int hash[] = new int[n+1];
+      /*int hash[] = new int[n+1];
         for(int i=0; i<n; i++){
             hash[nums[i]] = 1;
         }
@@ -28,6 +28,16 @@ class Solution {
                 return i;
             }
         }
-        return -1;
+        return -1; */
+
+
+        //Optimal approach TC = O(n)  SC=O(1)
+        int S = (n * (n+1)) / 2;   //sum of n natural numbers
+        int sum = 0;
+
+        for(int i=0; i<n; i++){
+            sum += nums[i];
+        }
+        return S-sum;
     }
 }
