@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/VikasGodase5298/LeetCode-viks/tree/master/0009-palindrome-number) |
 | [0189-rotate-array](https://github.com/VikasGodase5298/LeetCode-viks/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/VikasGodase5298/LeetCode-viks/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/VikasGodase5298/LeetCode-viks/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/VikasGodase5298/LeetCode-viks/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/VikasGodase5298/LeetCode-viks/tree/master/0509-fibonacci-number) |
 ## Dynamic Programming
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/VikasGodase5298/LeetCode-viks/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/VikasGodase5298/LeetCode-viks/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/VikasGodase5298/LeetCode-viks/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/VikasGodase5298/LeetCode-viks/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/VikasGodase5298/LeetCode-viks/tree/master/0283-move-zeroes) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/VikasGodase5298/LeetCode-viks/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 ## Two Pointers
@@ -56,4 +58,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/VikasGodase5298/LeetCode-viks/tree/master/0204-count-primes) |
+## Hash Table
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/VikasGodase5298/LeetCode-viks/tree/master/0268-missing-number) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/VikasGodase5298/LeetCode-viks/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/VikasGodase5298/LeetCode-viks/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/VikasGodase5298/LeetCode-viks/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
