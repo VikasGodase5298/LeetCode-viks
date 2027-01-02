@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/VikasGodase5298/LeetCode-viks/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/VikasGodase5298/LeetCode-viks/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/VikasGodase5298/LeetCode-viks/tree/master/0283-move-zeroes) |
+| [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/VikasGodase5298/LeetCode-viks/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/VikasGodase5298/LeetCode-viks/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 ## Two Pointers
 |  |
